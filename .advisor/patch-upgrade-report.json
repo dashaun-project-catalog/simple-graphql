@@ -1,0 +1,15 @@
+{
+  "pom.xml" : {
+    "compile" : [ {
+      "coordinate" : "org.jspecify:jspecify",
+      "oldVersion" : "1.0.0",
+      "newVersion" : "1.0.1",
+      "scope" : "compile"
+    }, {
+      "coordinate" : "org.springframework.boot:spring-boot-starter-graphql",
+      "oldVersion" : "3.5.16",
+      "newVersion" : "3.5.17",
+      "scope" : "compile"
+    } ]
+  }
+}
